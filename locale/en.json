@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Memory manager",
+    "description": "Adds a Memory manager entry to the left sidebar. The page discloses contents progressively from overview to store, entry and full text, and draws every memory entry as an Obsidian-style relationship graph with entity hubs, hover highlighting, search, color groups and a local-graph depth control. It reads the Hermes archives under ~/.hermes read-only and writes only to a configurable active copy (default ~/.dsh/hermes-memory/data); the active files are created automatically on first write. Budgets match the Hermes kit (MEMORY 2200 / USER 1375 chars), can be lowered within a range in Settings, and honor HERMES_MEMORY_LIMIT / HERMES_MEMORY_USER_LIMIT. While enabled it also injects the selected memories into DSH session system prompts and exposes hermes_memory_read / hermes_memory_write tools to the agent. Turning the bundle off stops the injection, the tools and the page; it never edits the read-only Hermes archive."
+  }
+}

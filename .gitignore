@@ -1,0 +1,9 @@
+node_modules/
+output/
+_scratch/
+hermes-memory/
+*.zip
+*.sha256
+state.json
+.DS_Store
+Thumbs.db

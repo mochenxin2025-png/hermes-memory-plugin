@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "记忆管理",
+    "description": "在左侧栏加入「记忆管理」入口。页面按概览 → 存储 → 条目 → 全文渐进披露，并把每条记忆画成 Obsidian 风格的关系图谱（实体枢纽、悬停高亮、搜索、颜色分组、局部图深度）。默认只读加载 ~/.hermes 下的 Hermes 档案，写入只落在可配置的活跃副本（默认 ~/.dsh/hermes-memory/data）；活跃副本不存在时首次写入自动创建。预算与 Hermes 套件一致（MEMORY 2200 / USER 1375 字符），可在页面设置里于区间内下调，也支持 HERMES_MEMORY_LIMIT / HERMES_MEMORY_USER_LIMIT 覆盖。启用期间会把选中的记忆注入 DSH 会话系统提示，并向 Agent 暴露 hermes_memory_read / hermes_memory_write 工具；关闭插件后注入、工具与页面同时停止，且不会改动只读的 Hermes 档案。"
+  }
+}

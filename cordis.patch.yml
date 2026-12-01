@@ -1,0 +1,4 @@
+# 记忆管理 bundle：同一个包提供 Host 半片（读盘/写回/注入/工具）与浏览器半片（左栏入口 + 主面板）。
+- insert:
+    - id: hermes-memory
+      name: dsh-hermes-memory
